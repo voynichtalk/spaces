@@ -1,0 +1,23 @@
+Participants (usable runs): 1697; answers: 91944; first showings: 88550
+Completed all 65 snippets: 1248
+
+[1] or·aiin, 47 clips: the plain gap explains 72.6% of the clip-to-clip variation in the share answering "two" (held out, leave-one-clip-out). Crowd 50% point: 10.9 px
+[2] 1248 people who finished, or·aiin first showings:
+    always guess "two": 63.3%
+    one shared cut-off at 10.9 px: 76.3%
+    a personal cut-off per person (held out): 83.2%
+[3] Repeated snippets answered the same way: 86.7% (2941 of 3394)
+
+[4] Takahashi (IT 2a, 1999) vs the crowd majority, or·aiin clips:
+    all 47 clips (f31v.5 read as ar.aiin): agrees with the crowd majority on 43 of 47 clips (91.5%); on ZL-uncertain clips 17 of 19; matches the crowd more often than 91.3% of the 1248 people who finished
+    46 clips with identical letters: agrees with the crowd majority on 43 of 46 clips (93.5%); on ZL-uncertain clips 17 of 18; matches the crowd more often than 96.0% of the 1248 people who finished
+    Fisher exact test, 19 ZL-uncertain clips (Takahashi call x crowd majority): p = 0.0039
+    For comparison, ZL agrees with the crowd majority on 25 of 28 or·aiin clips where ZL is certain (89.3%)
+[5] all 38 clips where ZL is certain (all four word pairs): one random person agrees with ZL 83.8%; the majority of 5 random people 91.1%
+[5] the 28 certain or·aiin clips: one random person agrees with ZL 80.3%; the majority of 5 random people 88.2%
+
+[6] Familiarity groups: low 1410, middle 210, high 77
+    or·aiin, all 47 clips: "two" low 63.0% | middle 62.7% | high 70.4% (n answers 54499/8499/3068)
+    dy·qo, ZL uncertain (2 clips): "two" low 43.0% | middle 52.6% | high 85.5% (n answers 2329/359/131)
+    ol·chedy: "two" low 45.3% | middle 45.8% | high 48.2% (n answers 6952/1084/386)
+    s·aiin: "two" low 39.5% | middle 37.6% | high 45.1% (n answers 6968/1091/386)
